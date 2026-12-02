@@ -1,0 +1,5 @@
+Flask==2.0.2
+Werkzeug==2.0.3
+tqdm
+pywin32; sys_platform == "win32"
+# tkinter ships with the standard Python installer (not pip-installable)
